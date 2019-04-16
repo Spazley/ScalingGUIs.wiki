@@ -8,16 +8,16 @@ ScalingGUIs replaces the GUI scale button in the Video Settings menu with a cust
 
 * The **GUI Scale** slider is the main GUI scale setting.  It controls the scale for any GUI without a custom setting.
 * The **HUD Scale** slider controls the scale of the ingame HUD. [[Wiki Page|HUD-Scale]]
-* The **Tooltip Scale** slider controls the scale of tooltips.
+* The **Tooltip Scale** slider controls the scale of tooltips. [[Wiki Page|Tooltip-Scale]]
 
 ***
 
 Below the slider settings are category settings buttons.
 
-* **Custom Individual GUI Scales**
-* **Custom Group GUI Scales**
-* **GUI Class Blacklist**
-* **General Settings**
+* **[[Custom Individual GUI Scales|Individual-Scales]]** 
+* **[[Custom Group GUI Scales|Group-Scales]]**
+* **[[GUI Class Blacklist|Blacklist]]**
+* **[[General Settings|General-Settings]]**
 
 ***
 
