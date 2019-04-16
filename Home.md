@@ -46,3 +46,11 @@ The sliders in ScalingGUIs range from 0 to 9.
 ***
 
 Setting changes won't show until after you close the main ScalingGUIs menu.
+
+***
+
+## Credits
+
+* Special thanks to unascribed for inspiration through Vise and several methods
+  * [GitHub](https://github.com/elytra/Vise)
+  * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/vise)
