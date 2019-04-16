@@ -7,7 +7,7 @@ ScalingGUIs replaces the GUI scale button in the Video Settings menu with a cust
 [[/images/SG_main.png|ScalingGUIs main scales menu]]
 
 * The **GUI Scale** slider is the main GUI scale setting.  It controls the scale for any GUI without a custom setting.
-* The **HUD Scale** slider controls the scale of the ingame HUD. [Wiki Page](/HUD-Scale.md)
+* The **HUD Scale** slider controls the scale of the ingame HUD. [[Wiki Page|HUD-Scale]]
 * The **Tooltip Scale** slider controls the scale of tooltips.
 
 ***
