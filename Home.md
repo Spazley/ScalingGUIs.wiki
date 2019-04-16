@@ -21,4 +21,19 @@ Below the slider settings are category settings buttons.
 
 ***
 
+# Sliders
+
+The sliders in ScalingGUIs range from 0 to 9.
+
+| Value | Scale |
+| ----- | ------- |
+| 0 | AUTO (MAX): Scale to the largest possible scale. Like vanilla "Auto" |
+| 1 | SMALL: Scale of 1x. Smallest possible scale. Like vanilla "Small" |
+| 2 | NORMAL: Scale of 2x. Like vanilla "Normal" |
+| 3 | LARGE: Scale of 3x. Like vanilla "Large" |
+| 4-8 | 4x-8x. |
+| 9 | Match the scale of the main GUI scale entry |
+
+***
+
 Setting changes won't show until after you close the main ScalingGUIs menu.
