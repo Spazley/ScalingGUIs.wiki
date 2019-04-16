@@ -13,6 +13,7 @@ Open the **New Group Entry** menu to create a new custom scale setting.
 This screen presents the components to create a new group entry.
 
 * **Select GUI Class Name** opens a screen to select a GUI class name from a list of logged names.
+  * Note:  This screen will only be populated if **persistentLog** in [[General Settings|General-Settings]] has been `true` at some point.
 * **New GUI Class Name** presents a text box to manually input the GUI class name for the new entry.
   * This text box will automatically update when a class name is chosen via **Select GUI Class Name**.
 * **New GUI Display Name** presents a text box to input a custom name for the entry in the **Custom Group GUI Scales** menu.
