@@ -9,3 +9,6 @@ HUD:
 [[/images/HUD/SG_main_HUD_shown.png|HUD shown]]
 [[/images/HUD/SG_main_HUD_GUI_shown.png|HUD shown behind a GUI]]
 
+***
+
+Setting changes won't show until after you close the main ScalingGUIs menu.
