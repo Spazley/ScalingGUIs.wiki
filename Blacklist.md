@@ -24,6 +24,3 @@ With the blacklist array screen open, add a new entry for the recipes GUI (`mezz
 
 Return to the game to see the effects.  \*Note this example has the crafting table GUI scale set to 2 (NORMAL), the chest GUI scale set to 3 (LARGE), and the main GUI scale set to 4.
 
-<div align="center">
-  <a href="https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE"><img src="https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" alt="IMAGE ALT TEXT"></a>
-</div>
