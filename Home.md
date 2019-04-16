@@ -41,6 +41,7 @@ The sliders in ScalingGUIs range from 0 to 9.
 * Add select-value screen to blacklist config category to add new blacklist value from logged class names
 * Consider adding system to recouple GUI scales.  Will allow for a single slider to scale multiple differently-named GUIs regardless of class ancestry.
 * Look into decoupling JEI plugins within the recipes GUI.
+* Consider decoupling different HUD elements.
 
 ***
 
