@@ -30,4 +30,4 @@ Return to the game to see the effects.  \*Note this example has the crafting tab
 
 ## Miscellaneous
 
-If the **updateBlacklist** config option in the **General Settings** menu is true, the default blacklist values will be added to the blacklist when the main ScalingGUIs menu is closed.
+If the **updateBlacklist** config option in the **[[General Settings|General-Settings]]** menu is true, the default blacklist values will be added to the blacklist when the main ScalingGUIs menu is closed.
