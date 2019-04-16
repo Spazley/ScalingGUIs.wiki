@@ -25,3 +25,9 @@ With the blacklist array screen open, add a new entry for the recipes GUI (`mezz
 Return to the game to see the effects.  \*Note this example has the crafting table GUI scale set to 2 (NORMAL), the chest GUI scale set to 3 (LARGE), and the main GUI scale set to 4.
 
 [[/images/blacklist/SG_blacklist_recipesgui_show.gif|Recipes GUI changing scale]]
+
+***
+
+## Miscellaneous
+
+If the **updateBlacklist** config option in the **General Settings** menu is true, the default blacklist values will be added to the blacklist when the main ScalingGUIs menu is closed.
