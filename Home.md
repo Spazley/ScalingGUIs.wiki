@@ -53,4 +53,4 @@ Setting changes won't show until after you close the main ScalingGUIs menu.
 
 * Special thanks to unascribed for inspiration through Vise and several methods
   * [GitHub](https://github.com/elytra/Vise)
-  * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/vise)
+  * [CurseForge](https://minecraft.curseforge.com/projects/vise)
