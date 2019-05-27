@@ -16,6 +16,7 @@ Below the slider settings are category settings buttons.
 
 * **[[Custom Individual GUI Scales|Individual-Scales]]** 
 * **[[Custom Group GUI Scales|Group-Scales]]**
+* **[[Dynamic Scales Whitelist|Dynamic-Scales]]**
 * **[[GUI Class Blacklist|Blacklist]]**
 * **[[General Settings|General-Settings]]**
 
