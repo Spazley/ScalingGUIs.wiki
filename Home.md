@@ -31,7 +31,7 @@ The sliders in ScalingGUIs range from 0 to 9.
 | 1 | SMALL: Scale of 1x. Smallest possible scale. Like vanilla "Small" |
 | 2 | NORMAL: Scale of 2x. Like vanilla "Normal" |
 | 3 | LARGE: Scale of 3x. Like vanilla "Large" |
-| 4-8 | 4x-8x. |
+| 4-8 | 4x-8x |
 | 9 | Match the scale of the main GUI scale entry |
 
 ***
@@ -41,7 +41,16 @@ The sliders in ScalingGUIs range from 0 to 9.
 * Add select-value screen to blacklist config category to add new blacklist value from logged class names
 * Consider adding system to recouple GUI scales.  Will allow for a single slider to scale multiple differently-named GUIs regardless of class ancestry.
 * Look into decoupling JEI plugins within the recipes GUI.
+* Consider decoupling different HUD elements.
 
 ***
 
 Setting changes won't show until after you close the main ScalingGUIs menu.
+
+***
+
+## Credits
+
+* Special thanks to unascribed for inspiration through Vise and several methods
+  * [GitHub](https://github.com/elytra/Vise)
+  * [CurseForge](https://minecraft.curseforge.com/projects/vise)
